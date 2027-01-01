@@ -1,0 +1,84 @@
+<html>
+    <head>
+        <title></title>
+        <link rel="stylesheet" type="text/css" href="Parallax_Effect_GSAP_ScrollTrigger.css">
+    </head>
+    <body>
+            <section>
+                <img src="bg.jpg" id="bg">
+                <h2 id="text">Mountains</h2>
+                <img src="man.png" id="man">
+                <img src="clouds_1.png" id="clouds_1">
+                <img src="clouds_2.png" id="clouds_2">
+                <img src="mountain_left.png" id="mountain_left">
+                <img src="mountain_right.png" id="mountain_right">
+            </section>
+            <div class="sec">
+                <h2>ScrollTrigger Is Aewsome</h2>
+                <p>Lorem Ipsum dolor sit amet consectetur adising slit, sed do eius mod tempor incididunt ut labore 
+                    magna aliqua. Ut wnmsdsfs sdfs s sdfsadfs sd sfsa asf sfwas q  sfs sdLorem Ipsum dolor sit amet consectetur adising slit, sed do eius mod tempor incididunt ut labore 
+                    magna aliqua. Ut wnmsdsfs sdfs s sdfsadfs sd sfsa asf sfwas q  sfs sdLorem Ipsum dolor sit amet consectetur adising slit, sed do eius mod tempor incididunt ut labore 
+                    magna aliqua. Ut wnmsdsfs sdfs s sdfsadfs sd sfsa asf sfwas q  sfs sd<br><br>
+                    Lorem Ipsum dolor sit amet consectetur adising slit, sed do eius mod tempor incididunt ut labore 
+                    magna aliqua. Ut wnmsdsfs sdfs s sdfsadfs sd sfsa asf sfwas q  sfs sdLorem Ipsum dolor sit amet consectetur adising slit, sed do eius mod tempor incididunt ut labore 
+                    magna aliqua. Ut wnmsdsfs sdfs s sdfsadfs sd sfsa asf sfwas q  sfs sd<br><br>
+                    Lorem Ipsum dolor sit amet consectetur adising slit, sed do eius mod tempor incididunt ut labore 
+                    magna aliqua. Ut wnmsdsfs sdfs s sdfsadfs sd sfsa asf sfwas q  sfs sdLorem Ipsum dolor sit amet consectetur adising slit, sed do eius mod tempor incididunt ut labore 
+                    magna aliqua. Ut wnmsdsfs sdfs s sdfsadfs sd sfsa asf sfwas q  sfs sd<br><br>
+                
+                    Lorem Ipsum dolor sit amet consectetur adising slit, sed do eius mod tempor incididunt ut labore 
+                    magna aliqua. Ut wnmsdsfs sdfs s sdfsadfs sd sfsa asf sfwas q  sfs sd<br><br>
+                    Lorem Ipsum dolor sit amet consectetur adising slit, sed do eius mod tempor incididunt ut labore 
+                    magna aliqua. Ut wnmsdsfs sdfs s sdfsadfs sd sfsa asf sfwas q  sfs sdLorem Ipsum dolor sit amet consectetur adising slit, sed do eius mod tempor incididunt ut labore 
+                    magna aliqua. Ut wnmsdsfs sdfs s sdfsadfs sd sfsa asf sfwas q  sfs sd<br><br></p>
+            </div>
+            <script src="E:\website\CSS & JS\Parallax_Effect_GSAP_ScrollTrigger\gsap.min.js"></script>
+            <script src="E:\website\CSS & JS\Parallax_Effect_GSAP_ScrollTrigger\ScrollTrigger.min.js"></script>
+            <script>
+                gsap.to("#bg",{
+                    scrollTrigger :{
+                        scrub:1
+                    },
+                    scale:1.5
+                });
+                gsap.to("#man",{
+                    scrollTrigger :{
+                        scrub:1
+                    },
+                    scale:0.5
+                });
+                gsap.to("#mountain_left",{
+                    scrollTrigger :{
+                        scrub:1
+                    },
+                    x : -500,
+                });
+                
+                gsap.to("#mountain_right",{
+                    scrollTrigger :{
+                        scrub:1
+                    },
+                    x : 500,
+                });
+                gsap.to("#clouds_1",{
+                    scrollTrigger :{
+                        scrub:1
+                    },
+                    x : 200,
+                });
+                gsap.to("#clouds_2",{
+                    scrollTrigger :{
+                        scrub:1
+                    },
+                    x : -200,
+                });
+                
+                gsap.to("#text",{
+                    scrollTrigger :{
+                        scrub:1
+                    },
+                    y : 500,
+                });
+            </script>
+    </body>
+</html>

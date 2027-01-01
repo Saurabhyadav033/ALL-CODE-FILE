@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>arrey lecture </title>
+</head>
+<body>
+    <form name="frm">
+        <p><input type="text" name="txt" id="txt" placeholder="Enter Device Name"></p>
+        <p><input type="button" value="Add" onclick="add()"><input type="button" value="search" onclick="search()"><input type="button" value="delete" onclick="del()"><input type="button" value="show data" onclick="show()"></p>
+        <textarea name="ans" cols="30" rows="15" disabled></textarea>
+    </form>
+    <script>
+        let data ;
+        let items=["I phone"];
+        function add()
+        {
+            data=document.frm.txt.value;
+            items.push(data);
+            document.frm.ans.value=data+"Is added to the store";
+            document.frm.txt.value=""
+            document.getElementById("txt").focus();
+
+        }
+        function search()
+        {
+            data=document.frm.txt.value;
+            let a=0;
+            for( let i=0;i<items.length;i++)
+            {
+                if (items[i]==data)
+                {
+                    a++;
+                }
+            }
+            if(a>0)
+            {
+            document.frm.ans.value=data+"Is Avilable in the store";
+
+            }
+            else
+            {
+            document.frm.ans.value=data+"Is out of the stock";
+
+            }
+        }
+        function del()
+        {
+            data=document.frm.txt.value;
+            let a=0;
+        for( let i=0;i<items.length;i++)
+        {
+            if (items[i]==data)
+            {
+                delete items[i];
+                a++;
+
+            }
+        }
+        if(a>0)
+        {
+            document.frm.ans.value=data+"Is deleted from store";
+
+        }
+        else
+        {
+            document.frm.ans.value=data+"Is out of stock";
+            
+        }
+    }
+
+    function show()
+    {
+        document.frm.ans.value=items;
+    }
+    </script>
+</body>
+</html>

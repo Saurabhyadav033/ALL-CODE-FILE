@@ -1,0 +1,61 @@
+<html>
+    <head>
+        <title>country task</title>
+    </head>
+    <body>
+        <form name="frm">
+            <center>
+            <fieldset style="width: 50%;">
+                <legend align="center">country</legend>
+                <p>country
+                    <select name="countries">
+                        <option>--select country--</option>
+                        <option value="India">INDIA </option>
+                        <option value="America">America</option>
+                        <option value="Pakistan">pakistan</option>
+                        <option value="Nepal">Nepal</option>
+                        <option value="Srilanka">Srilanka</option>
+                        <option value="China">china</option>
+                        <option value="Bhutan">Bhutan</option>
+
+                        
+                    </select>
+                </p>
+                <p><input type="button" value="click" onclick="search"></p>
+            </fieldset>
+            <fieldset style="width:30%";>
+        
+        <p>country <input type="text" name="country" disabled></p>
+        <p>capital <input type="text" name="capital" disabled></p>
+        <p>Money sighn <input type="text" name="sighn" disabled></p>
+        <p>spoken language <input type="text" name="lang" disabled></p>
+    </fieldset>
+        </form>
+    </center>
+    <script>
+        function search()
+        {
+            let countries,country,capita,sighn,lang;
+
+        countries=document.frm.countries. value;
+        country=document.frm.country.value=countries;
+
+    
+
+            sighn=document.frm.sighn.value;
+
+
+
+           switch("countries")
+           {
+            case "Inda": 
+                sighn="₹"   
+                break;
+
+           }
+           sighn="₹"
+
+        }
+    </script>
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>var,let,const.keyword</title>
+    </head>
+    <body>
+        <form name="frm">
+            <p>first number<input type="number" name="amount" id="num1"></p>
+            <p>second number<input type="number" name="qty" id="num2"></p>
+            <p><input type="button" value="add" onclick="add()"></p>
+            <p>answer <input type="number" name="ans" id="ans1"></p>
+            <p>answer <span  name="ans1" id="ans2"></span></p>
+
+ </form>
+ <script>
+    // let a=parseFloat(prompt("amount"))
+    // let b=parseFloat(prompt("qty"))
+    // let c=a*b("multipication="*c)
+    
+
+    function add()
+    {
+        // let a=parseInt(document.getElementById("num1").value);
+        // let b=parseInt(document.getElementById("num2").value);
+        // let (document.getElementById("ans").value=a+b);
+
+
+
+        let a=parseInt(document.frm.amount.value);
+        let b=parseInt(document.frm.qty.value);
+        document.frm.ans.value=a+b;
+    }
+</script>
+ 
+    </body>
+</html>

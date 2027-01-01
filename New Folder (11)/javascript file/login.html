@@ -1,0 +1,42 @@
+<html>
+    <head>
+        <title>login</title>
+    </head>
+    <body>
+        <form name="frm">
+        <p>Username: <input type="text" name="saurabh" ></p>
+        <p>password: <input type="password" name="saurabh1" ></p>
+        <p><input type="button" value="login" onclick="login()"></p>
+        <p name="msg"></p>
+        </form>
+    <script>
+        function login()
+        {
+        let user=document.frm.saurabh.value;
+        let pass=document.frm.saurabh1.value;
+
+        if(user=="saurabh" && pass=="1234")
+          { 
+            alert("login Sucessful");
+          
+        }
+
+        else if(user!="saurabh"&& pass!="1234")
+        {
+          
+            alert("username and password both are wrong");
+        }
+        else if(pass!="1234")
+        {
+            alert("password is incorrect");
+        }
+        else 
+        {
+        
+            alert("user name is incorrect");
+        }
+       
+   }
+    </script>
+    </body>
+</html>

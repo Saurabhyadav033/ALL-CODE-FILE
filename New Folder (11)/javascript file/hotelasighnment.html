@@ -1,0 +1,72 @@
+<html>
+    <head>
+        <title>caffe bill</title>
+    </head>
+    <body>
+        
+        <form name="frm">
+            <center>
+        <fieldset style="width:50%";>
+            <legend >hotel</legend>
+            <p>seclect order:
+                <select name="items">
+                    <option value="coffe">coffe-$2</option>
+                    <option value="cold coffe">cold coffe-$4</option>
+                    <option value="black coffe">black coffe-$6</option>
+                    <option value="cake">cake-$10</option>
+                </select>
+            </p>
+            <p>qty <input type="number" name="qty"></p>
+            <p><input type="button" value="order" onclick="order()"></p>
+        </fieldset>
+      
+    
+        <p>seclect order: <input type="text" name="sord" disabled></p>
+        <p>cost: <input type="text" name="cost" disabled></p>
+        <p>Gst: <input type="text" name="gst"  disabled></p>
+        <p>total Amount <input type="text" name="tot" disabled></p>
+    </center>
+
+
+    </form>
+    <script>
+        
+        function order()
+        {
+            let items,qty,value,cost,gst,tot;
+            items=document.frm.items.value;
+            document.frm.sord.value=items;
+            qty=document.frm.qty.value;
+
+            switch(items)
+            {
+                case "coffe":
+                  value=2 ;
+                  break;
+                case "cold coffe":
+                    value=4 ;
+                    break;
+                case "black coffe":
+                value=6 ;
+                break;
+                case "cake":
+                value=10 ;
+                break;
+                default: ("select items")
+            }
+            cost=value*qty;
+            document.frm.cost.value="$" +cost+ " /";
+            gst=cost*0.16;
+            document.frm.gst.value="$"+gst+"/";
+            tot=cost+gst;
+            document.frm.tot.value="$"+tot+"/";
+
+            
+            
+
+        }
+
+
+    </script>
+    </body>
+</html>

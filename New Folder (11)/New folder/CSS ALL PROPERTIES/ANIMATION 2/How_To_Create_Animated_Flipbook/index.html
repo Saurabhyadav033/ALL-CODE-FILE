@@ -1,0 +1,119 @@
+<html>
+
+<head>
+    <title>Flip Book Using html and css - Easy Tutorials</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <link rel="stylesheet" type="text/css" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+</head>
+
+<body>
+
+    <div class="hero">
+        <div class="col">
+            <div class="product">
+                <img src="mobile.png" alt="">
+            </div>
+        </div>
+        <div class="col">
+            <div class="features">
+                <div id="card1">
+                    <i class="fa fa-camera"></i>
+                    <h3>Camera</h3>
+                    <h4>64MP Rear<br>20MP Front</h4>
+                </div>
+                <div id="card2">
+                    <i class="fa fa-mobile"></i>
+                    <h3>Display</h3>
+                    <h4>16.53cm<br>(6.52inch)<br>HD+ Display</h4>
+                </div>
+                <div id="card3">
+                    <i class="fa fa-battery-half"></i>
+                    <h3>Battery</h3>
+                    <h4>5000 mAh<br>Li-Polymer</h4>
+                </div>
+                <div id="card4">
+                    <i class="fa fa-microchip"></i>
+                    <h3>Processor</h3>
+                    <h4>Media Tek Helio<br>G90T Processor</h4>
+                </div>
+                <div id="card5">
+                    <i class="fa fa-shield"></i>
+                    <h3>Warrenty</h3>
+                    <h4>1 Yr On Phone<br>6 Months On Accessories</h4>
+                </div>
+                <div id="card6">
+                    <i class="fa fa-database"></i>
+                    <h3>Storage</h3>
+                    <h4>6 GB | 64 GB<br>Expandable<br>Upto 512 GB</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+    
+        var card1 = document.getElementById("card1");
+        var card2 = document.getElementById("card2");
+        var card3 = document.getElementById("card3");
+        var card4 = document.getElementById("card4");
+        var card5 = document.getElementById("card5");
+        var card6 = document.getElementById("card6");
+        
+        card1.onclick = function(){
+            card1.style.transform = "rotate(0deg)";
+            card2.style.transform = "rotate(40deg)";
+            card3.style.transform = "rotate(50deg)";
+            card4.style.transform = "rotate(60deg)";
+            card5.style.transform = "rotate(70deg)";
+            card6.style.transform = "rotate(80deg)";
+        }
+    card2.onclick = function(){
+            card1.style.transform = "rotate(-10deg)";
+            card2.style.transform = "rotate(0deg)";
+            card3.style.transform = "rotate(40deg)";
+            card4.style.transform = "rotate(50deg)";
+            card5.style.transform = "rotate(60deg)";
+            card6.style.transform = "rotate(70deg)";
+        }
+    card3.onclick = function(){
+            card1.style.transform = "rotate(-20deg)";
+            card2.style.transform = "rotate(-10deg)";
+            card3.style.transform = "rotate(0deg)";
+            card4.style.transform = "rotate(40deg)";
+            card5.style.transform = "rotate(50deg)";
+            card6.style.transform = "rotate(60deg)";
+        }
+    card4.onclick = function(){
+            card1.style.transform = "rotate(-30deg)";
+            card2.style.transform = "rotate(-20deg)";
+            card3.style.transform = "rotate(-10deg)";
+            card4.style.transform = "rotate(0deg)";
+            card5.style.transform = "rotate(40deg)";
+            card6.style.transform = "rotate(50deg)";
+        }
+    card5.onclick = function(){
+            card1.style.transform = "rotate(-40deg)";
+            card2.style.transform = "rotate(-30deg)";
+            card3.style.transform = "rotate(-20deg)";
+            card4.style.transform = "rotate(-10deg)";
+            card5.style.transform = "rotate(0deg)";
+            card6.style.transform = "rotate(40deg)";
+        }
+    card6.onclick = function(){
+            card1.style.transform = "rotate(-50deg)";
+            card2.style.transform = "rotate(-40deg)";
+            card3.style.transform = "rotate(-30deg)";
+            card4.style.transform = "rotate(-20deg)";
+            card5.style.transform = "rotate(-10deg)";
+            card6.style.transform = "rotate(0deg)";
+        }
+    
+    </script>
+
+
+
+
+</body>
+
+</html>

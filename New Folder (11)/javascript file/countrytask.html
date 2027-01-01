@@ -1,0 +1,140 @@
+<html>
+    <head>
+        <title>country asighnment </title>
+    </head>
+    <body>
+        <form name="frm">
+            <center>
+            <fieldset style="width:50%;">
+                <legend>COUNTRIES</legend>
+                <P> SELECT COUNTRIES
+                    <select name="c">
+                        <option value="">---select country---</option>
+                        <option value="India">INDIA</option>
+                        <option value="China">CHINA</option>
+                        <option value="Pakistan">PAKISTAN</option>
+                        <option value="Bhutan">BHUTAN</option>
+                        <option value="Nepal">NEPAL</option>
+                        <option value="Srilanka">SRILANKA</option>
+                        <option value="Afganistan">AFGANISTAN</option>
+                        <option value="America">AMERICA</option>
+                        <option value="Russia">RUSSIA</option>
+                        <option value="Isreal">ISREAL</option>
+
+
+
+
+                    </select>
+                </P>
+                <p><input type="button" value="search" onclick="search()"></p>
+            </fieldset><br>
+            <br>
+            <fieldset style="width: 30%;">
+               <p>SELECTED COUNTRY:<input type="text" name="cun" disabled></p>
+        <p>CAPITAL:<input type="text" name="cap" disabled></p>
+        <p>CURRENCY:<input type="text" name="cur" disabled></p>
+        <p>SPOKEN LANGUAGE:<input type="text" name="lang" disabled></p>
+        <p> RELIGON : <input type="text" name="religon" disabled></p>
+    </fieldset>
+        </form>
+    </center>
+    <script>
+        function search()
+        {
+        let c,cun,cap,cur,lang,value;
+        c=document.frm.c.value;
+       cun=document.frm.cun.value=c;
+       switch(c)
+       {
+        case "India": 
+        cap="delhi";
+        cur="rupees ₹";
+        lang="hindi";
+        religon="Hindus"
+        break;
+        case "China": 
+        cap="Bejing";
+        cur="Yuan ¥";
+        lang="Mandarin";
+        religon="NO Religon";
+
+        break;
+        case "Pakistan":
+        cap="Islamabad";
+        cur=" Pakistani rupee";
+        lang="urdu";
+        religon="Islam";
+
+        break;
+        case "Bhutan": 
+        cap="Thimphu";
+        cur="Ngultrum";
+        lang="Dzongkha";
+        religon="Buddhism";
+        
+        break;
+        case "Nepal": 
+        cap="Kathmandu ";
+        cur=" Nepalese rupee(NPR)";
+        lang="nepali";
+        religon="Hindu";
+
+        break;
+        case "Srilanka": 
+        cap="colombo ";
+        cur=" Sri Lankan Rupee";
+        lang="sinhala";
+        religon="Buddhism";
+
+        break;
+        case "Afganistan":
+        cap="Kabul";
+        cur="Afhgani ";
+        lang="Dari and Pashto"; 
+        religon="Islam";
+        break;
+
+        case "America":
+        cap="Washington, D.C.";
+        cur="Dollar $";
+        lang="English";
+        religon="Christianity"; 
+        break;
+
+        case "Russia":
+        cap="Moscow";
+        cur="Rube ₽";
+        lang="Russian"; 
+        religon="Orthodox Christianity";
+        break;
+        
+        case "Isreal":
+        cap="Jerusalem";
+        cur="Shekel";
+        lang="Hebrew"; 
+        religon="Judaism";
+        break;
+
+        case "default":"Enter a valid input"
+        break;
+       
+       }
+       document.frm.cap.value=cap;
+       document.frm.cur.value=cur;
+       document.frm.lang.value=lang;
+       document.frm.religon.value=religon;
+
+
+
+
+    }
+
+    
+       
+
+    
+    </script>
+
+        
+    </body>
+</html>

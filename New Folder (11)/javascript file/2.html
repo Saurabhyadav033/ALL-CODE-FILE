@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <title>task</title>
+
+    </head>
+    <form name="frm">
+        <p>Enter Amount <input type="number" name="mala" id="num1"></p>
+        <p>submit<input type="button" value="click" onclick="add()"></p>
+        <p>QTY <input type="number" name="mala" id="num5"></p>
+        <p>cost <input type="number" name="mala" id="num2"></p>
+        <p>GST <input type="number" name="multipication" id="num3"></p>
+        <p>total <input type="number" name="mala" id="num4">
+        
+        
+
+       
+
+    </form>
+    <script>
+        function add ()
+        {
+            let a=parseInt(document.getElementById("num1").value);
+            let b=parseInt(document.getElementById("num5").value);
+           let s=parseInt (document.getElementById("num2").value=a*b);
+            let c=s*6/100;
+            document.getElementById("num3").value=c;
+            let d=s+c;
+            document.getElementById("num4").value=d;
+
+
+            
+
+        }
+
+    
+</script>
+</html>

@@ -1,0 +1,33 @@
+	<!-- 1.tag selector -->
+	<style type="text/css">
+		
+		
+		{
+			background-color:orange ;
+			font-size:30px;
+			color: white;
+			text-align:left;
+			font-family:Latin ;
+
+		}
+/*		2.class selector*/
+
+				.saurabh{
+			background-color:white ;
+			font-size:30px;
+			color: blue;
+			text-align:left;
+			font-family:Latin ;
+
+		}
+/*		3. id selector*/
+
+		    #saurabh{
+			background-color:green ;
+			font-size:30px;
+			color: white;
+			text-align:left;
+			font-family:Latin ;
+
+		}
+	</style>

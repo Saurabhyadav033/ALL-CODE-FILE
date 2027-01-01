@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Shutter Menu</title>
+        <script src="httpd://kit.fontawesome.com/c4254e24a8.js"></script>
+        <link rel="stylesheet" href="How_To_Make_Shutter_Menu_Using_HTML_&_CSS.css">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    </head>
+    <body>
+        <div class="hero">
+            <div class="navbar">
+                <img src="logo.png" class="logo">
+                <img src="menu.png" class="menu" id="menuIcon">
+            </div>
+            <div class="text-box">
+                <h1>Shutter menu Design</h1>
+                <p>Subscribe easy tutorals hindi youtube channel to watch
+                    more video on website development.<br>
+                    press the bell icon to get instent notification for latest videos</p>
+            </div>
+            <div class="row">
+                <div id="leftCol">
+                    <ul>
+                        <li>Home</li>
+                        <li>About Us</li>
+                        <li>Pricing</li>
+                        <li>Booking</li>
+                        <li>Content</li>
+                </ul>
+                </div>
+                <div id="rightCol">
+                    <div>
+                        <i class="fa fa-facebook" aria-hidden="true"></i>
+                        <i class="fa fa-instagram" aria-hidden="true"></i>
+                        <i class="fa fa-twitter" aria-hidden="true"></i>
+                        <i class="fa fa-pinterest" aria-hidden="true"></i>
+                        <i class="fa fa-youtube" aria-hidden="true"></i>
+                    </div>
+                    <img src="close.png" id="closeIcon">
+                </div>
+            </div>
+        </div>
+        <script>
+            var menuIcon = document.getElementById("menuIcon");
+            var closeIcon = document.getElementById("closeIcon");
+            var leftCol = document.getElementById("leftCol");
+            var rightCol = document.getElementById("rightCol");
+
+            menuIcon.onclick = function(){
+                leftCol.style.transform = "translateX(0px)";
+                rightCol.style.transform = "translateX(0px)";
+            }
+
+            closeIcon.onclick = function(){
+                leftCol.style.transform = "translateX(-100%)";
+                rightCol.style.transform = "translateX(100%)";
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <title>NESTED..IF..ELSE</title>
+    </head>
+    <body>
+        <form name="frm">
+        <p>Username: <input type="text" name="saurabh" ></p>
+        <p>password: <input type="password" name="saurabh1" ></p>
+        <p><input type="button" value="login" onclick="login()"></p>
+        <p id="msg"></p>
+        </form>
+        <script>
+            function login()
+            {
+                let user=document.frm.saurabh.value;
+                let pass=document.frm.saurabh1.value;
+
+                if(user!="@saurabh"&&pass!="@1234" )
+                {
+                {
+                    document.getElementById("msg").innerHTML="user name and password both are incorrect"
+                }
+
+                if(user=="@saurabh")
+                
+                    if(pass=="@1234")
+                    {
+                        alert("login sucessfuly");
+                        document.getElementById("msg").innerHTML="WELCOME" + user
+                    }
+                
+                else
+                {
+                    document.getElementById("msg").innerHTML="user name is incorrect"
+                }
+                }    
+            
+                else
+                {
+                    document.getElementById("msg").innerHTML="password is incorrect"
+
+                }
+            }
+                
+
+                
+
+                
+         
+
+            
+        </script>
+    </body>
+</html>

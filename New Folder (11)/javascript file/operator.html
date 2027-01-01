@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>find odd & even number</title>
+    </head>
+    <body>
+    <form name="frm">
+        <p>Enter no: <input type="number" name="num"></p>
+        <p><input type="button" value="submit" onclick="check()"></p>
+        <p>Ans <input type="text" name="ans" disabled></p>
+
+    </form>
+    <script>
+        function check()
+        // {
+        //     let num=parseInt(document.frm.num.value);
+        //     if(num%2==0)
+        //     {
+        //         document.frm.ans.value="even no.";
+        //     }
+        //     else
+        //     {
+        //         document.frm.ans.value="odd number";
+        //     }
+
+        // }
+        {
+           let num=parseInt(document.frm.num.value);
+           if(num%2==1)
+           {
+            document.frm.ans.value="odd value";
+           }
+           else
+           {
+            document.frm.ans.value="even number";
+
+           }
+        }
+    </script>
+        </body>
+</html>

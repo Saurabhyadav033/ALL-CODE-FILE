@@ -1,0 +1,43 @@
+body{
+	background: #dfecfo;
+	font-family: segoe UI;
+	font-size: 100px;
+	margin: 0;
+}
+header{
+	width: 100%;
+	height: 60px;
+	background: #001518;
+	box-shadow: 2px 2px 3px black;
+}
+.logo{
+	width: 20%;
+	float: left;
+	margin-top: 5px;
+}
+.container{
+	width: 80%;
+	margin-left: 10%;
+	margin-right: 10%;
+}
+nav{
+	line-height: 60px;
+	width: 80%;
+}
+nav ul{
+	margin: 0px;
+	float: right;
+}
+nav ul li{
+	display: inline;
+	margin-left: 50px;
+}
+nav li a{
+	color:#f23900;
+	text-decoration: none;
+	font-size: 18px;
+}
+nav li a:hover{
+	font-size: 16px;
+	border-bottom: solid 2px #f23900;
+}

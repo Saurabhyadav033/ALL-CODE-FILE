@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <center>
+    <form>
+<p>Coustmer Name <input type="text" id="name"></p>
+<p>Purchase Item:
+    <select id="item" >
+    <option value="AC">Air Conditioner</option>
+    <option value="TV">LCD</option>
+</select></p>                   
+<p>Purchase Amount <input type="number"  id="pamt"></p>
+<p><input type="button" value="click" onclick="plus()"></p>
+</fieldset>
+</form>
+</center>
+
+<script>
+function plus()
+{
+    let cname=(document.getElementById("name").value);
+    let item=(document.getElementById("item").value);
+    let pamt=parseInt(document.getElementById("pamt").value);
+    let d;
+    let n;
+    let tax;
+
+    switch(item)
+    {
+        case "AC":
+        if(pamt<=20000)
+        {
+            d=pamt*0.05;
+            n=pamt-d;
+        }
+
+        else if(pamt>20000 && pamt<=40000)
+            {
+                d=pamt*0.075
+                n=pamt-d;
+            }
+
+            else if(pamt>40000 && pamt<=60000)
+            {
+                d=pamt*0.1
+                n=pamt-d;
+            }
+            else
+            {
+                d=pamt*0.12
+                n=pamt-d;
+            }
+            break;
+            case "TV":
+        if(pamt<=20000)
+        {
+            d=pamt*0.025
+            n=pamt-d;
+
+        }
+
+        else if(pamt>20000 && pamt<=40000)
+            {
+                d=pamt*0.05
+                n=pamt-d;
+
+            }
+
+            else if(pamt>40000 && pamt<=60000)
+            {
+                d=pamt*0.07
+                n=pamt-d;
+
+            }
+            else
+            {
+                d=pamt*0.085
+                n=pamt-d;
+
+            }
+            break;
+            alert("Enter a valid input")
+            break;
+    }
+    tax=n*0.125;
+    totamt=tax+n;
+
+    document.write("coustmer name:"+cname);
+    document.write("<br>");
+    document.write("<br>");
+    document.write("Purchase item:"+item);
+    document.write("<br>");
+    document.write("<br>");
+    document.write("purchase amount:"+pamt);
+    document.write("<br>");
+    document.write("<br>");
+    document.write("Discount  :" +d);
+    document.write("<br>");
+    document.write("<br>");
+    document.write("tax :"+tax);
+    document.write("<br>");
+    document.write("<br>");
+document.write("total amount"+totamt);
+    
+    
+                          
+}
+</script>
+
+
+    
+</body>
+</html>

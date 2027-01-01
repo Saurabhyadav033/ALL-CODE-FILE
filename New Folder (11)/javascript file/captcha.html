@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captcha</title>
+</head>
+<body onload="refresh()">
+    <form name="frm">
+    <p>username <input type="text" name="uname"></p>
+    <p>password <input type="password" name="pass"></p>
+    <p>
+        <table>
+            <tr><td><b><i><del><mark><span id="captcha"></span></mark></del></i></b></td>
+            <td><input type="button" value="Refresh" onclick="refresh()"></td></tr>
+        </table>
+    </p>
+
+    <p>Enter captcha :<input type="text" name="captcha"></p>
+    <p><input type="button" value="login" onclick="login()"></p>
+</form>
+<script>
+    let cap;
+    function refresh()
+    {
+        let str=["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","A","B","C","D","E","F","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z","1","2","3","4","5","6","7","8","9","0"]
+
+    let newstr="";    
+    for (let i=1;i<=6;i++)
+    {
+        newstr=newstr+str[Math.floor(Math.random()*str.length)];
+
+    }
+    cap=newstr;
+    document.getElementById("captcha").innerHTML=newstr;
+}
+function login()
+{
+   let uname=document.frm.uname.value;
+   let pass =document.frm.pass.value;
+   let captcha=document.frm.captcha.value;
+
+   if(captcha==cap)
+   {
+
+   if(uname=="saurabh" && pass=="saurabh@1234")
+          { 
+            alert("login Sucessful"+refresh())
+          
+        }
+
+        else if(uname!="saurabh"&& pass!="saurabh@1234")
+        {
+          
+            alert("username and password both are wrong"+refresh())
+        }
+        else if(pass!="saurabh@1234")
+        {
+            alert("password is incorrect"+refresh())
+        }
+        else 
+        {
+        
+            alert("user name is incorrect"+refresh())
+        }
+        
+
+    }
+    else
+    {
+        alert("Enter a valid captcha"+refresh())
+    }
+}
+</script>
+</body>
+</html>

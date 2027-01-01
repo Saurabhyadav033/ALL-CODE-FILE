@@ -1,0 +1,70 @@
+<html>
+    <head>
+        <title>marksheet pdf</title>
+    </head>
+    <body>
+        <form name="frm">
+        <p>html <input type="number" name="num1" ></p>
+        <p>css <input type="number" name="num2" ></p>
+        <p>js <input type="number" name="num3" ></p>
+        <p>c++ <input type="number" name="num4" ></p>
+        <p>python <input type="number" name="num5"></p>
+        <p>dbms <input type="number" name="num6" ></p>
+        <p><input type="button" value="calculate" onclick="marksheet()" ></p>
+        <p>total<input type="number" name="total" ></p>
+        <p>percent <input type="number" name="percent"></p>
+        <p>grade <input type="text" name="grade" ></p>
+    </form>
+    <script>
+        function marksheet()
+        {
+            let num1=parseInt(document.frm.num1.value);
+            let num2=parseInt(document.frm.num2.value);
+            let num3=parseInt(document.frm.num3.value);
+            let num4=parseInt(document.frm.num4.value);
+            let num5=parseInt(document.frm.num5.value);
+            let num6=parseInt(document.frm.num6.value);
+
+         let total=num1+num2+num3+num4+num5+num6;
+         document.frm.total.value=total;
+         let percent=(total/600)*100;
+         document.frm.percent.value=percent;
+
+         if(percent>=90 )
+         {
+         document.frm.grade.value="A";
+
+         }
+         else if(percent>=80)
+         {
+         document.frm.grade.value="B";
+         }
+
+         else if(percent>=70)
+         {
+            
+            document.frm.grade.value="C";
+
+         }
+         else if(percent>=60)
+         {
+         document.frm.grade.value="D";
+         }
+         
+         else if(percent>=40)
+         {
+         document.frm.grade.value="E";
+
+         }
+         else
+         {
+            document.frm.grade.value="Fail";
+
+         }
+
+}
+
+       
+    </script>
+    </body>
+</html>

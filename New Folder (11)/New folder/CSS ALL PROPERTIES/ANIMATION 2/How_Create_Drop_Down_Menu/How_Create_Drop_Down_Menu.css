@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+body{
+    background: #e3edf7;
+}
+.navbar{
+    text-align: center;
+    box-shadow:  0px 5px 10px -3px #c9d1de;
+}
+.navbar ul{
+    display: inline-flex;
+    list-style-type: none;
+}
+.navbar ul .main-menu{
+    display: block;
+    margin: 10px 40px;
+    padding: 15px;
+    box-shadow: 6px 6px 10px -1px rgba(0,0,0,0.15),
+    -6px -6px 10px -1px rgba(255,255,255,0.7);
+    border: 1px solid rgba(0,0,0,0);
+    border-radius: 5px;
+
+}
+.navbar ul .main-menu a{
+    text-decoration: none;
+    color: #7e8e9a;
+    font-size: 14px;
+    font-weight: bold;
+}
+.navbar ul .main-menu:hover{
+    box-shadow: inset 4px 4px 6px -1px rgba(0,0,0,0.2),
+    -4px -4px 6px -1px rgba(255,255,255,0.7),
+    -0.5px -0.5px 0px rgba(255,255,255,1),
+    0.5px 0.5px 0px rgba(255,255,255,0.15),
+    0px 12px 10px -10px rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.01);
+    border-radius: 5px;
+    transition: translateY(2px);
+}
+.navbar ul .main-menu:hover a{
+    color: #000;    
+}
+.navbar .fa{
+    margin-right: 8px;
+    color: #7e8a9a;
+}
+.navbar ul .main-menu:hover .fa{
+    color: #bd0c0c;
+}
+.dropdown-menu{
+    display: none;
+}
+.navbar ul .main-menu:hover .dropdown-menu{
+    display: block;
+    position: absolute;
+    box-shadow: 6px 6px 10px -1px rgba(0,0,0,0.15),
+    -6px -6px 10px -1px rgba(255,255,255,0.7);
+    border-radius: 5px;
+    background: #e3edf7;
+    margin-top: 16px;
+    margin-left: -15px;
+}
+.navbar ul .main-menu:hover .dropdown-menu ul{
+    list-style-type: none;
+    display: block;
+    margin: 10px;
+}
+.navbar ul .main-menu:hover .dropdown-menu ul li{
+    width: 150px;
+    padding: 10px;
+    background: transparent;
+    border-radius: 0;
+    text-align: left;
+}
+.dropdown-menu .hover-me .inner-menu{
+    display: none !important;
+}
+.dropdown-menu .hover-me:hover .inner-menu{
+    position: absolute;
+    display: block !important;
+    margin-top: -40px !important;
+    margin-left: 160px;
+    box-shadow: 6px 6px 10px -1px rgba(0,0,0,0.15),
+    -6px -6px 10px -1px rgba(255,255,255,0.7);
+    border-radius: 5px;
+    background: #e3edf7;
+}
